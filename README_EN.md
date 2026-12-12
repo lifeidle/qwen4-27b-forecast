@@ -1,7 +1,7 @@
 # Qwen4-27B Forecast
 
 > Tracking the latest public clues and expected performance of Qwen4-27B · switching to benchmarks once weights drop
-> Stage: **watching** · Updated 2026-12-04 · [中文版](./README.md) · [Previous-gen archive](./docs/qwen3.8-benchmark-archive.en.md)
+> Stage: **watching** · Updated 2026-12-12 · [中文版](./README.md) · [Previous-gen archive](./docs/qwen3.8-benchmark-archive.en.md)
 
 ---
 
