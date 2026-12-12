@@ -3,9 +3,9 @@
 <desc>左侧为可核查的一手事实，右侧为未证实传闻，紧凑横向排列。</desc>
 <style>
 text{font-family:system-ui,sans-serif}
-.h{fill:#3C3C3A;font-size:12px;font-weight:500}
-.m{fill:#5F5E5A;font-size:11px}
-.s{fill:#888780;font-size:10px}
+.h{fill:#3C3C3A;font-size:14px;font-weight:500}
+.m{fill:#5F5E5A;font-size:13px}
+.s{fill:#888780;font-size:12px}
 .g{fill:#639922}
 .a{fill:#BA7517}
 .ln{stroke:#D3D1C7;stroke-width:0.5}
