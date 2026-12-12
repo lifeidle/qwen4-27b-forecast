@@ -1,7 +1,7 @@
 # Qwen4-27B Forecast
 
 > 追踪 Qwen4-27B 的最新公开线索与预期表现 · 权重发布后切换为实测
-> 当前阶段：**观察期** · 更新：2026-12-04 · [English](./README_EN.md) · [上一代实测档案](./docs/qwen3.8-benchmark-archive.md)
+> 当前阶段：**观察期** · 更新：2026-12-12 · [English](./README_EN.md) · [上一代实测档案](./docs/qwen3.8-benchmark-archive.md)
 
 ---
 
@@ -10,12 +10,14 @@
 ![最新消息网格 · 浅色](./assets/qwen4-news-grid.svg#gh-light-mode-only)
 ![最新消息网格 · 深色](./assets/qwen4-news-grid-dark.svg#gh-dark-mode-only)
 
-**当前判断（12-04）**：代码支持已就位（transformers v5.26.0），**发布只差权重**。今天开源的是 35B-A3B（MoE）而非 27B；27B 是否延续 dense、是否换架构，官方依旧无定论。
+**当前判断（12-12）**：代码支持已就位（transformers v5.26.0），**发布只差权重**。12-09 Qwen 自家 open-computer-use 仓 PR 泄露未官宣型号 `qwen4-air`（内部已用于 OPCBench 验证）——Qwen4 家族又添一名，27B 的排期可能受影响；HF 仍无 27B 权重（401 对照测试无信息量）。
 
 <details><summary>逐条消息与来源链接（点击展开）</summary>
 
 | 时间 | 消息 | 等级 | 来源 |
 |---|---|:---:|---|
+| **12-09** | QwenLM/open-computer-use PR #9（0.30.0 release，已合并）首次出现 `qwen4-air`：OPCBench macOS 100 任务、57/100 paired、R2 得分 80.47（gpt-6.1-sol 84.74 / deepseek-v4.1-flash 71.72 同场对照）；0.29.0 已用 air 内测，内部至少用了两个 release 周期；HF 无权重、无参数、无公告；后续 PR #10/#11（0.31.0/0.32.0）不再提及 | 🟢 | [PR #9](https://github.com/QwenLM/open-computer-use/pull/9) · [diff 原文](https://github.com/QwenLM/open-computer-use/pull/9/files) |
+| **12-10** | r/LocalLLaMA 线程发酵（405+ upvotes）；社区推测 Air 定位 Flash 以下 / 内部代号，**均无官方依据**，不做数字外推 | 🟡 | [MindPattern 汇总](https://mindpattern.ai/f/38225) |
 | **12-04 13:30** | 35B-A3B 规格披露：256 专家 / 智能指数 25 / 单任务成本 1/6 / 18GB 可跑；明确首开的是 35B | 🟢 | [智东西](https://news.qq.com/rain/a/20261204A0925T00) |
 | **12-04** | HF 官博《Welcome Qwen 4》主打端侧，未提 27B / 参数 / license / 日期 | 🟢 | [HF Blog](https://huggingface.co/blog/qwen4) |
 | **12-04** | Transformers v5.26.0 发布，Qwen4 stable，示例 `Qwen/Qwen4-27B` | 🟢 | [Releases](https://github.com/huggingface/transformers/releases) |
