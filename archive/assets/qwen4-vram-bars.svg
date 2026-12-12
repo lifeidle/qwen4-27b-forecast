@@ -3,10 +3,10 @@
 <desc>四种精度下 27B 模型显存占用估算，INT4 可在 24GB 单卡运行。</desc>
 <style>
 text{font-family:system-ui,sans-serif}
-.ttl{fill:#3C3C3A;font-size:15px;font-weight:600}
-.lb{fill:#2C2C2A;font-size:12px;font-weight:500}
-.val{fill:#fff;font-size:11px;font-weight:600}
-.note{fill:#6B6B66;font-size:10px}
+.ttl{fill:#3C3C3A;font-size:17px;font-weight:600}
+.lb{fill:#2C2C2A;font-size:14px;font-weight:500}
+.val{fill:#fff;font-size:13px;font-weight:600}
+.note{fill:#6B6B66;font-size:12px}
 @media (prefers-color-scheme:dark){.ttl{fill:#F0F0EC}.lb{fill:#E6E6E3}.note{fill:#9A9A94}}
 </style>
 <text x="24" y="26" class="ttl">显存需求估算 · 理论权重下限（GB）</text>
