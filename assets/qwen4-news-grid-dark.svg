@@ -1,6 +1,6 @@
 <svg viewBox="0 0 1000 400" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
 <title>Qwen4-27B 最新消息横向网格</title>
-<desc>十条消息按时间倒序排列成两行五列卡片网格，颜色标注证据等级。</desc>
+<desc>十二条消息按时间倒序排列成三行五列卡片网格，颜色标注证据等级。</desc>
 <style>
 text{font-family:system-ui,sans-serif}
 .ttl{fill:#F0F0EC;font-size:15px;font-weight:600}
@@ -15,103 +15,111 @@ text{font-family:system-ui,sans-serif}
 <rect x="872" y="16" width="46" height="18" rx="9" fill="#BA7517"/><text x="895" y="29" class="tag" text-anchor="middle">线索</text>
 <rect x="924" y="16" width="46" height="18" rx="9" fill="#D4537E"/><text x="947" y="29" class="tag" text-anchor="middle">传闻</text>
 
-<rect x="24" y="44" width="186" height="160" rx="10" fill="#0C3B2E" stroke="#1D9E75" stroke-width="0.5"/>
+<rect x="24" y="44" width="186" height="104" rx="10" fill="#0C3B2E" stroke="#1D9E75" stroke-width="0.5"/>
 <rect x="24" y="44" width="186" height="24" rx="10" fill="#1D9E75"/>
-<text x="34" y="60" class="dt">12-04 13:30</text>
-<text x="34" y="92" class="bd">35B-A3B 规格全披露</text>
-<text x="34" y="110" class="sub">256 专家 / 智能指数 25</text>
-<text x="34" y="126" class="sub">单任务成本 1/6</text>
-<text x="34" y="142" class="sub">18GB 内存可跑</text>
-<text x="34" y="166" class="sub">首开的是 35B 非 27B</text>
-<text x="34" y="188" class="sub">智东西 · 一手</text>
+<text x="34" y="60" class="dt">12-09</text>
+<text x="34" y="84" class="bd">qwen4-air 泄露</text>
+<text x="34" y="100" class="sub">open-computer-use PR #9</text>
+<text x="34" y="114" class="sub">OPCBench 57/100 · 80.47</text>
+<text x="34" y="128" class="sub">未官宣 · 无权重</text>
+<text x="34" y="142" class="sub">GitHub · 一手</text>
 
-<rect x="220" y="44" width="186" height="160" rx="10" fill="#0C3B2E" stroke="#1D9E75" stroke-width="0.5"/>
-<rect x="220" y="44" width="186" height="24" rx="10" fill="#1D9E75"/>
-<text x="230" y="60" class="dt">12-04</text>
-<text x="230" y="92" class="bd">HF 官博发文</text>
-<text x="230" y="110" class="sub">Welcome Qwen 4</text>
-<text x="230" y="126" class="sub">主打端侧</text>
-<text x="230" y="142" class="sub">未提 27B / 参数</text>
-<text x="230" y="166" class="sub">未提 license / 日期</text>
-<text x="230" y="188" class="sub">HF Blog · 一手</text>
+<rect x="220" y="44" width="186" height="104" rx="10" fill="#3D2A0D" stroke="#BA7517" stroke-width="0.5"/>
+<rect x="220" y="44" width="186" height="24" rx="10" fill="#BA7517"/>
+<text x="230" y="60" class="dt">12-10</text>
+<text x="230" y="84" class="bd">Reddit 线程发酵</text>
+<text x="230" y="100" class="sub">405+ upvotes · 128 评论</text>
+<text x="230" y="114" class="sub">社区猜测定位与代号</text>
+<text x="230" y="128" class="sub">均无官方依据</text>
+<text x="230" y="142" class="sub">r/LocalLLaMA · 线索</text>
 
-<rect x="416" y="44" width="186" height="160" rx="10" fill="#0C3B2E" stroke="#1D9E75" stroke-width="0.5"/>
+<rect x="416" y="44" width="186" height="104" rx="10" fill="#0C3B2E" stroke="#1D9E75" stroke-width="0.5"/>
 <rect x="416" y="44" width="186" height="24" rx="10" fill="#1D9E75"/>
-<text x="426" y="60" class="dt">12-04 02:09</text>
-<text x="426" y="92" class="bd">Transformers v5.26.0</text>
-<text x="426" y="110" class="sub">Qwen4 正式 stable</text>
-<text x="426" y="126" class="sub">示例 checkpoint</text>
-<text x="426" y="142" class="sub">Qwen/Qwen4-27B</text>
-<text x="426" y="166" class="sub"></text>
-<text x="426" y="188" class="sub">GitHub · 一手</text>
+<text x="426" y="60" class="dt">12-04 13:30</text>
+<text x="426" y="84" class="bd">35B-A3B 规格披露</text>
+<text x="426" y="100" class="sub">256 专家 / 智能指数 25</text>
+<text x="426" y="114" class="sub">18GB 可跑</text>
+<text x="426" y="128" class="sub">首开 35B 非 27B</text>
+<text x="426" y="142" class="sub">智东西 · 一手</text>
 
-<rect x="612" y="44" width="186" height="160" rx="10" fill="#0C3B2E" stroke="#1D9E75" stroke-width="0.5"/>
+<rect x="612" y="44" width="186" height="104" rx="10" fill="#0C3B2E" stroke="#1D9E75" stroke-width="0.5"/>
 <rect x="612" y="44" width="186" height="24" rx="10" fill="#1D9E75"/>
-<text x="622" y="60" class="dt">12-03</text>
-<text x="622" y="92" class="bd">PR #51678 合并</text>
-<text x="622" y="110" class="sub">Add qwen4 · 20 commits</text>
-<text x="622" y="126" class="sub">+6977 行代码</text>
-<text x="622" y="142" class="sub">新增 2 个模型类</text>
-<text x="622" y="166" class="sub"></text>
-<text x="622" y="188" class="sub">GitHub · 一手</text>
+<text x="622" y="60" class="dt">12-04</text>
+<text x="622" y="84" class="bd">HF 官博 / v5.26.0</text>
+<text x="622" y="100" class="sub">Welcome Qwen 4 端侧</text>
+<text x="622" y="114" class="sub">示例 Qwen/Qwen4-27B</text>
+<text x="622" y="128" class="sub">未提 27B 日期</text>
+<text x="622" y="142" class="sub">HF / GitHub · 一手</text>
 
-<rect x="808" y="44" width="168" height="160" rx="10" fill="#3D2A0D" stroke="#BA7517" stroke-width="0.5"/>
-<rect x="808" y="44" width="168" height="24" rx="10" fill="#BA7517"/>
-<text x="818" y="60" class="dt">12-01</text>
-<text x="818" y="92" class="bd">三档型号点名</text>
-<text x="818" y="110" class="sub">4B / 27B dense</text>
-<text x="818" y="126" class="sub">/ 35B-A3B MoE</text>
-<text x="818" y="142" class="sub">27B INT4 测于</text>
-<text x="818" y="158" class="sub">Arc Pro B70</text>
-<text x="818" y="188" class="sub">OpenVINO · 线索</text>
+<rect x="808" y="44" width="168" height="104" rx="10" fill="#0C3B2E" stroke="#1D9E75" stroke-width="0.5"/>
+<rect x="808" y="44" width="168" height="24" rx="10" fill="#1D9E75"/>
+<text x="818" y="60" class="dt">12-03</text>
+<text x="818" y="84" class="bd">PR #51678 合并</text>
+<text x="818" y="100" class="sub">+6977 行 · 2 模型类</text>
+<text x="818" y="114" class="sub">qwen4 + qwen4_moe</text>
+<text x="818" y="128" class="sub">dense + MoE 双架构</text>
+<text x="818" y="142" class="sub">GitHub · 一手</text>
 
-<rect x="24" y="216" width="186" height="160" rx="10" fill="#3D1424" stroke="#D4537E" stroke-width="0.5"/>
-<rect x="24" y="216" width="186" height="24" rx="10" fill="#D4537E"/>
-<text x="34" y="232" class="dt">11-29</text>
-<text x="34" y="264" class="bd">Loop Transformer?</text>
-<text x="34" y="282" class="sub">X 用户声称 27B 采用</text>
-<text x="34" y="298" class="sub">事实核查已否证</text>
-<text x="34" y="314" class="sub">推断链零官方证据</text>
-<text x="34" y="338" class="sub">误读 27B 为「270」</text>
-<text x="34" y="360" class="sub">BestHub · 传闻</text>
+<rect x="24" y="156" width="186" height="104" rx="10" fill="#3D2A0D" stroke="#BA7517" stroke-width="0.5"/>
+<rect x="24" y="156" width="186" height="24" rx="10" fill="#BA7517"/>
+<text x="34" y="172" class="dt">12-01</text>
+<text x="34" y="196" class="bd">三档型号点名</text>
+<text x="34" y="212" class="sub">4B / 27B dense / 35B-A3B</text>
+<text x="34" y="226" class="sub">27B INT4 测于 B70</text>
+<text x="34" y="240" class="sub"></text>
+<text x="34" y="254" class="sub">OpenVINO · 线索</text>
 
-<rect x="220" y="216" width="186" height="160" rx="10" fill="#3D1424" stroke="#D4537E" stroke-width="0.5"/>
-<rect x="220" y="216" width="186" height="24" rx="10" fill="#D4537E"/>
-<text x="230" y="232" class="dt">11-26</text>
-<text x="230" y="264" class="bd">瑞克摇恶搞页</text>
-<text x="230" y="282" class="sub">Qwen4-27B-Preview</text>
-<text x="230" y="298" class="sub">100% Rick 0% 权重</text>
-<text x="230" y="314" class="sub">52 个仓库全抢注</text>
-<text x="230" y="338" class="sub"></text>
-<text x="230" y="360" class="sub">今日头条 · 传闻</text>
+<rect x="220" y="156" width="186" height="104" rx="10" fill="#3D1424" stroke="#D4537E" stroke-width="0.5"/>
+<rect x="220" y="156" width="186" height="24" rx="10" fill="#D4537E"/>
+<text x="230" y="172" class="dt">11-29</text>
+<text x="230" y="196" class="bd">Loop Transformer?</text>
+<text x="230" y="212" class="sub">X 用户声称 27B 采用</text>
+<text x="230" y="226" class="sub">事实核查已否证</text>
+<text x="230" y="240" class="sub">误读 27B 为「270」</text>
+<text x="230" y="254" class="sub">BestHub · 传闻</text>
 
-<rect x="416" y="216" width="186" height="160" rx="10" fill="#0C3B2E" stroke="#1D9E75" stroke-width="0.5"/>
-<rect x="416" y="216" width="186" height="24" rx="10" fill="#1D9E75"/>
-<text x="426" y="232" class="dt">11-16</text>
-<text x="426" y="264" class="bd">Qwen4-Max 发布</text>
-<text x="426" y="282" class="sub">2.4T 总参 / 71B 激活</text>
-<text x="426" y="298" class="sub">1M 上下文</text>
-<text x="426" y="314" class="sub">仅 API 闭源</text>
-<text x="426" y="338" class="sub">预告中小模型开源</text>
-<text x="426" y="360" class="sub">官方 · 一手</text>
+<rect x="416" y="156" width="186" height="104" rx="10" fill="#3D1424" stroke="#D4537E" stroke-width="0.5"/>
+<rect x="416" y="156" width="186" height="24" rx="10" fill="#D4537E"/>
+<text x="426" y="172" class="dt">11-26</text>
+<text x="426" y="196" class="bd">瑞克摇恶搞页</text>
+<text x="426" y="212" class="sub">Qwen4-27B-Preview</text>
+<text x="426" y="226" class="sub">52 个仓库全抢注</text>
+<text x="426" y="240" class="sub">零真实权重</text>
+<text x="426" y="254" class="sub">今日头条 · 传闻</text>
 
-<rect x="612" y="216" width="186" height="160" rx="10" fill="#3D2A0D" stroke="#BA7517" stroke-width="0.5"/>
-<rect x="612" y="216" width="186" height="24" rx="10" fill="#BA7517"/>
-<text x="622" y="232" class="dt">10-26</text>
-<text x="622" y="264" class="bd">Intel 内核泄露</text>
-<text x="622" y="282" class="sub">PR #22 · 已删 404</text>
-<text x="622" y="298" class="sub">5120 隐藏层</text>
-<text x="622" y="314" class="sub">四路残差 / QSA</text>
-<text x="622" y="338" class="sub">INT4 内核</text>
-<text x="622" y="360" class="sub">虎嗅 · 线索</text>
+<rect x="612" y="156" width="186" height="104" rx="10" fill="#0C3B2E" stroke="#1D9E75" stroke-width="0.5"/>
+<rect x="612" y="156" width="186" height="24" rx="10" fill="#1D9E75"/>
+<text x="622" y="172" class="dt">11-16</text>
+<text x="622" y="196" class="bd">Qwen4-Max 发布</text>
+<text x="622" y="212" class="sub">2.4T / 71B 激活 / 1M</text>
+<text x="622" y="226" class="sub">仅 API 闭源</text>
+<text x="622" y="240" class="sub">预告中小模型开源</text>
+<text x="622" y="254" class="sub">官方 · 一手</text>
 
-<rect x="808" y="216" width="168" height="160" rx="10" fill="#0C3B2E" stroke="#1D9E75" stroke-width="0.5"/>
-<rect x="808" y="216" width="168" height="24" rx="10" fill="#1D9E75"/>
-<text x="818" y="232" class="dt">09-22</text>
-<text x="818" y="264" class="bd">云栖大会官宣</text>
-<text x="818" y="282" class="sub">Qwen4 系列</text>
-<text x="818" y="298" class="sub">27B 列为</text>
-<text x="818" y="314" class="sub">开源权重档</text>
-<text x="818" y="338" class="sub"></text>
-<text x="818" y="360" class="sub">官方 · 一手</text>
+<rect x="808" y="156" width="168" height="104" rx="10" fill="#3D2A0D" stroke="#BA7517" stroke-width="0.5"/>
+<rect x="808" y="156" width="168" height="24" rx="10" fill="#BA7517"/>
+<text x="818" y="172" class="dt">10-26</text>
+<text x="818" y="196" class="bd">Intel 内核泄露</text>
+<text x="818" y="212" class="sub">PR #22 · 已删</text>
+<text x="818" y="226" class="sub">5120 隐藏层 / QSA</text>
+<text x="818" y="240" class="sub">INT4 内核</text>
+<text x="818" y="254" class="sub">虎嗅 · 线索</text>
+
+<rect x="24" y="268" width="186" height="104" rx="10" fill="#0C3B2E" stroke="#1D9E75" stroke-width="0.5"/>
+<rect x="24" y="268" width="186" height="24" rx="10" fill="#1D9E75"/>
+<text x="34" y="284" class="dt">09-22</text>
+<text x="34" y="308" class="bd">云栖大会官宣</text>
+<text x="34" y="324" class="sub">Qwen4 系列</text>
+<text x="34" y="338" class="sub">27B 列为开源权重档</text>
+<text x="34" y="352" class="sub"></text>
+<text x="34" y="366" class="sub">官方 · 一手</text>
+
+<rect x="220" y="268" width="186" height="104" rx="10" fill="#2C2C2A" stroke="#888780" stroke-width="0.5"/>
+<rect x="220" y="268" width="186" height="24" rx="10" fill="#888780"/>
+<text x="230" y="284" class="dt">12-12</text>
+<text x="230" y="308" class="bd">HF 复查：仍无权重</text>
+<text x="230" y="324" class="sub">@Qwen 列表无 27B</text>
+<text x="230" y="338" class="sub">401 对照测试无信息量</text>
+<text x="230" y="352" class="sub">transformers 无新 PR</text>
+<text x="230" y="366" class="sub">HF API · 一手</text>
 </svg>
