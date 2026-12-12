@@ -3,11 +3,11 @@
 <desc>八项规格的上代与预期并排对比，彩色条形标注证据等级。</desc>
 <style>
 text{font-family:system-ui,sans-serif}
-.ttl{fill:#F0F0EC;font-size:15px;font-weight:600}
-.hd{fill:#fff;font-size:11px;font-weight:600}
-.nm{fill:#E6E6E3;font-size:11px;font-weight:500}
-.old{fill:#9A9A94;font-size:11px}
-.new{fill:#E6E6E3;font-size:11px;font-weight:500}
+.ttl{fill:#F0F0EC;font-size:17px;font-weight:600}
+.hd{fill:#fff;font-size:13px;font-weight:600}
+.nm{fill:#E6E6E3;font-size:13px;font-weight:500}
+.old{fill:#9A9A94;font-size:13px}
+.new{fill:#E6E6E3;font-size:13px;font-weight:500}
 
 </style>
 <text x="24" y="26" class="ttl">规格预期 · 上代 vs Qwen4-27B</text>
