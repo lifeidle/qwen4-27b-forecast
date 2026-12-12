@@ -1,14 +1,14 @@
 # Qwen4-27B Forecast
 
 > 追踪 Qwen4-27B 的最新公开线索与预期表现 · 权重发布后切换为实测
-> 当前阶段：**观察期** · 更新：2026-12-12 · [English](./README_EN.md) · [上一代实测档案](./docs/qwen3.8-benchmark-archive.md)
+> 当前阶段：**观察期** · 更新：2026-12-12 · [English](./README_EN.md) · [上一代实测档案](./archive/docs/qwen3.8-benchmark-archive.md)
 
 ---
 
 ## 🔴 最新消息（倒序 · 最新在最上）
 
-![最新消息网格 · 浅色](./assets/qwen4-news-grid.svg#gh-light-mode-only)
-![最新消息网格 · 深色](./assets/qwen4-news-grid-dark.svg#gh-dark-mode-only)
+![最新消息网格 · 浅色](./archive/assets/qwen4-news-grid.svg#gh-light-mode-only)
+![最新消息网格 · 深色](./archive/assets/qwen4-news-grid-dark.svg#gh-dark-mode-only)
 
 **当前判断（12-12）**：代码支持已就位（transformers v5.26.0），**发布只差权重**。12-09 Qwen 自家 open-computer-use 仓 PR 泄露未官宣型号 `qwen4-air`（内部已用于 OPCBench 验证）——Qwen4 家族又添一名，27B 的排期可能受影响；HF 仍无 27B 权重（401 对照测试无信息量）。
 
@@ -35,8 +35,8 @@
 
 ## 📊 规格预期：上代 vs Qwen4-27B
 
-![规格对比 · 浅色](./assets/qwen4-spec-compare.svg#gh-light-mode-only)
-![规格对比 · 深色](./assets/qwen4-spec-compare-dark.svg#gh-dark-mode-only)
+![规格对比 · 浅色](./archive/assets/qwen4-spec-compare.svg#gh-light-mode-only)
+![规格对比 · 深色](./archive/assets/qwen4-spec-compare-dark.svg#gh-dark-mode-only)
 
 🟢 多模态来自 transformers v5.26.0 官方文档；🟡 架构线索来自 Intel PR #22（注：PR 原文明确无 QSA 权重、未端到端验证）；🔴 上下文与 license 为同代外推。
 
@@ -44,15 +44,15 @@
 
 ## 📈 发布进度
 
-![进度时间线 · 浅色](./assets/qwen4-timeline-bar.svg#gh-light-mode-only)
-![进度时间线 · 深色](./assets/qwen4-timeline-bar-dark.svg#gh-dark-mode-only)
+![进度时间线 · 浅色](./archive/assets/qwen4-timeline-bar.svg#gh-light-mode-only)
+![进度时间线 · 深色](./archive/assets/qwen4-timeline-bar-dark.svg#gh-dark-mode-only)
 
 ---
 
 ## 💾 显存需求
 
-![显存柱状图 · 浅色](./assets/qwen4-vram-bars.svg#gh-light-mode-only)
-![显存柱状图 · 深色](./assets/qwen4-vram-bars-dark.svg#gh-dark-mode-only)
+![显存柱状图 · 浅色](./archive/assets/qwen4-vram-bars.svg#gh-light-mode-only)
+![显存柱状图 · 深色](./archive/assets/qwen4-vram-bars-dark.svg#gh-dark-mode-only)
 
 **性能线索**（Intel PR #22，8×B70，32K 输入）：TP2 FP8 首 token 延迟 37.41s → 21.84s（-42%）。这是内核优化数据，**非模型质量评测**。
 
@@ -74,8 +74,8 @@
 
 ## 📚 文档
 
-- [证据日志](./docs/qwen4-evidence-log.md) · [规格推导](./docs/qwen4-spec-expectations.md)
-- [Qwen3.8-27B 实测档案](./docs/qwen3.8-benchmark-archive.md)（原仓库 338 行记录）· [English](./docs/qwen3.8-benchmark-archive.en.md)
+- [证据日志](./archive/docs/qwen4-evidence-log.md) · [规格推导](./archive/docs/qwen4-spec-expectations.md)
+- [Qwen3.8-27B 实测档案](./archive/docs/qwen3.8-benchmark-archive.md)（原仓库 338 行记录）· [English](./archive/docs/qwen3.8-benchmark-archive.en.md)
 
 ---
 

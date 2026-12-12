@@ -1,14 +1,14 @@
 # Qwen4-27B Forecast
 
 > Tracking the latest public clues and expected performance of Qwen4-27B · switching to benchmarks once weights drop
-> Stage: **watching** · Updated 2026-12-12 · [中文版](./README.md) · [Previous-gen archive](./docs/qwen3.8-benchmark-archive.en.md)
+> Stage: **watching** · Updated 2026-12-12 · [中文版](./README.md) · [Previous-gen archive](./archive/docs/qwen3.8-benchmark-archive.en.md)
 
 ---
 
 ## 🔴 Latest news (newest first)
 
-![News grid light](./assets/qwen4-news-grid.svg#gh-light-mode-only)
-![News grid dark](./assets/qwen4-news-grid-dark.svg#gh-dark-mode-only)
+![News grid light](./archive/assets/qwen4-news-grid.svg#gh-light-mode-only)
+![News grid dark](./archive/assets/qwen4-news-grid-dark.svg#gh-dark-mode-only)
 
 **Current assessment (Dec 4)**: code support is fully in place (transformers v5.26.0); **only the weights are missing**. Today's open release was 35B-A3B (MoE), not 27B — whether 27B stays dense or changes architecture remains unconfirmed.
 
@@ -33,8 +33,8 @@
 
 ## 📊 Expected specs: previous vs Qwen4-27B
 
-![Specs light](./assets/qwen4-spec-compare.svg#gh-light-mode-only)
-![Specs dark](./assets/qwen4-spec-compare-dark.svg#gh-dark-mode-only)
+![Specs light](./archive/assets/qwen4-spec-compare.svg#gh-light-mode-only)
+![Specs dark](./archive/assets/qwen4-spec-compare-dark.svg#gh-dark-mode-only)
 
 🟢 multimodal from official transformers docs; 🟡 arch clues from Intel PR #22 (which states no QSA weights, no end-to-end validation); 🔴 context and license are extrapolations.
 
@@ -42,15 +42,15 @@
 
 ## 📈 Release progress
 
-![Progress light](./assets/qwen4-timeline-bar.svg#gh-light-mode-only)
-![Progress dark](./assets/qwen4-timeline-bar-dark.svg#gh-dark-mode-only)
+![Progress light](./archive/assets/qwen4-timeline-bar.svg#gh-light-mode-only)
+![Progress dark](./archive/assets/qwen4-timeline-bar-dark.svg#gh-dark-mode-only)
 
 ---
 
 ## 💾 VRAM estimate
 
-![VRAM light](./assets/qwen4-vram-bars.svg#gh-light-mode-only)
-![VRAM dark](./assets/qwen4-vram-bars-dark.svg#gh-dark-mode-only)
+![VRAM light](./archive/assets/qwen4-vram-bars.svg#gh-light-mode-only)
+![VRAM dark](./archive/assets/qwen4-vram-bars-dark.svg#gh-dark-mode-only)
 
 **Kernel clue** (Intel PR #22, 8×B70, 32K input): TP2 FP8 first-token latency 37.41s → 21.84s (-42%). Kernel optimization data, **not model quality**.
 
@@ -72,8 +72,8 @@
 
 ## 📚 Docs
 
-- [Evidence log](./docs/qwen4-evidence-log.md) · [Spec derivation](./docs/qwen4-spec-expectations.md)
-- [Qwen3.8-27B benchmark archive](./docs/qwen3.8-benchmark-archive.en.md) (338 lines) · [中文](./docs/qwen3.8-benchmark-archive.md)
+- [Evidence log](./archive/docs/qwen4-evidence-log.md) · [Spec derivation](./archive/docs/qwen4-spec-expectations.md)
+- [Qwen3.8-27B benchmark archive](./archive/docs/qwen3.8-benchmark-archive.en.md) (338 lines) · [中文](./archive/docs/qwen3.8-benchmark-archive.md)
 
 ---
 
