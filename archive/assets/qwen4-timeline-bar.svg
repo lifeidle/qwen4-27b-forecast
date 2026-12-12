@@ -3,10 +3,10 @@
 <desc>十个节点的横向进度条，七个已完成，27B 权重与实测待开始。</desc>
 <style>
 text{font-family:system-ui,sans-serif}
-.ttl{fill:#3C3C3A;font-size:15px;font-weight:600}
-.dt{fill:#fff;font-size:10px;font-weight:600}
-.lb{fill:#2C2C2A;font-size:10px;font-weight:500}
-.sub{fill:#6B6B66;font-size:9px}
+.ttl{fill:#3C3C3A;font-size:17px;font-weight:600}
+.dt{fill:#fff;font-size:12px;font-weight:600}
+.lb{fill:#2C2C2A;font-size:12px;font-weight:500}
+.sub{fill:#6B6B66;font-size:11px}
 @media (prefers-color-scheme:dark){.ttl{fill:#F0F0EC}.lb{fill:#E6E6E3}.sub{fill:#9A9A94}}
 </style>
 <text x="24" y="26" class="ttl">发布进度 · 7/9 完成 · 权重待发布</text>
